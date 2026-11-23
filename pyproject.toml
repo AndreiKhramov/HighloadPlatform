@@ -1,0 +1,22 @@
+[project]
+name = "highload-platform"
+version = "0.1.0"
+description = "Training highload platform for handling IoT-data"
+authors = [
+    {name = "Andrey Khramov",email = "ter_ah@mail.ru"}
+]
+requires-python = ">=3.13"
+dependencies = [
+    "pydantic (~=2.14.3)",
+    "pydantic-core (~=2.50.4)",
+    "fastapi (~=0.162.2)",
+    "mako (~=1.4.3)",
+    "markupsafe (~=3.0.4)",
+    "alembic (~=1.20.1)",
+    "sqlalchemy (~=2.1.8)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
