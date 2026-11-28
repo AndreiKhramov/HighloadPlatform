@@ -1,4 +1,13 @@
 # Byte-compiled / optimized / DLL files
+
+
+# PyCharm
+.idea/
+*.iml
+
+# Python
+
+*.py[cod]
 __pycache__/
 *.py[codz]
 *$py.class
